@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cooking Website</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Italiana&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+<style>
+    .hero-sec{
+        background: url("images/18a4dd98df3f69e67bd04818d66171d3758e7611.jpg") center/cover no-repeat;
+        height: 600px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .course-section {
+        min-height: 100vh;
+        background:
+            linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+            url("images/Baking\ Mobile\ Phone\ WallpaperCrumbl\ Cookies.png") center/cover no-repeat;
+        padding: 50px;
+    }
+
+    .course-title {
+        color: #fff;
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: 50px;
+    }
+
+    .custom-accordion .accordion-item {
+        background: transparent;
+        border: none;
+        margin-bottom: 20px;
+    }
+
+    .custom-accordion .accordion-button {
+        border-radius: 14px;
+        padding: 18px 25px;
+        font-size: 1.5rem;
+        font-weight: 500;
+        background: #fff;
+        color: #000;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    .custom-accordion .accordion-button::after {
+        transform: scale(1.2);
+    }
+
+    .custom-accordion .accordion-button:not(.collapsed) {
+        background: #fff;
+        color: #000;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .chef-img1 {
+        width:100%;
+        height:650px;
+        object-fit: cover;
+        border-radius: 30px;
+    }
+
+    .duration-body {
+        background: #ffffff;
+        border-radius: 14px;
+        padding: 20px;
+        font-size: 1.1rem;
+        box-shadow: inset 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .more-details-btn {
+        background: #f4a261;
+        color: #fff;
+        border-radius: 20px;
+        padding: 6px 18px;
+        border: none;
+    }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="logo-wrapper">
+            <img src="images/download - 2025-09-20T133804.354.png" class="logo-img">
+            <div class="logo-overlay">
+            My Cooking<br>My Style
+            </div>
+        </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+      <ul class="navbar-nav gap-4">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="course.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="d-flex align-items-center gap-4">
+      <i class="fa-solid fa-cart-shopping nav-icon"></i>
+      <i class="fa-regular fa-user nav-icon"></i>
+      <button class="btn signin-btn" onclick="window.location.href='signIn.html'">Sign In</button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-sec">
+    <h2 style="color: white;font-weight: bold;font-size: 3rem;">Courses</h2>
+</section>
+
+<section class="course-section">
+    <h2 style="text-align: center;margin: 50px auto;font-size: 3rem;font-weight: bold;color: white;">All Courses Detail</h2>
+    <h2 style="margin: 100px auto;font-size: 2.5rem;font-weight: bold;color: white;">Course Detail</h2>
+  <div class="container-fluid">
+    <div class="row g-5">
+        <div class="col-lg-6">
+            <img src="images/🍲👩_🍳 Culinary Adventures Begin_ Master the Art with Cooking Classes in.png" class="chef-img1" alt="Chef Cooking">
+        </div>
+
+        <div class="col-lg-6 mb-4">
+            <h2 class="course-title">Indian Cooking:</h2>
+
+            <div class="accordion custom-accordion" id="courseAccordion">
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#one">
+                        Course Duration
+                    </button>
+                    <div id="one" class="accordion-collapse collapse mt-2">
+                        <div class="accordion-body duration-body">
+                            <h2 style="font-weight: bold;">Duration :</h2>
+                            <p style="font-size: 1.5rem;">12 Weeks (3 Months)</p>
+                            <button class="btn btn-sm more-details-btn" onclick="window.location.href='courseDuration.html'">
+                            More Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+          
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#two" onclick="window.location.href='courseFormat.html'">
+                    Course Format
+                    </button>
+                    <div id="two" class="accordion-collapse collapse" ></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#three">
+                    Teaching Level
+                    </button>
+                    <div id="three" class="accordion-collapse collapse mt-2">
+                        <div class="accordion-body duration-body">
+                            <h2 style="font-weight: bold;">Teaching Levels</h2><br>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Beginner</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Intermediate</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Advanced</p>
+                            <button class="btn btn-sm more-details-btn">
+                                More Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#four">
+                    Alternatives
+                    </button>
+                    <div id="four" class="accordion-collapse collapse">
+                        <div class="accordion-body duration-body">
+                            <h2 style="font-weight: bold;">Alternatives Details</h2>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Video Lessons,</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Downloadable recipes,</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Assignments,</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Q&A</p>
+                            <button class="btn btn-sm more-details-btn">
+                                More Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#five">
+                    Including Dishes
+                    </button>
+                    <div id="five" class="accordion-collapse collapse">
+                        <div class="accordion-body duration-body">
+                            <h2 style="font-weight: bold;">Including Dishes</h2>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Everyday Meals</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Regional Indian Specialties</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Street Food Favorites</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Festive & Special Occasion Dishes</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Snacks & Appentizers</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Indian Sweets & Desserts</p>
+                            <p style="font-size: 1.5rem;"><i class="fa-solid fa-chevron-right me-2"></i>Modern & Fusion Indian Dishes</p>
+                            <button class="btn btn-sm more-details-btn" onclick="window.location.href='meals.html'">
+                                More Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-5" style="margin-top: 100px;">
+        <div class="col-lg-6 mb-4">
+            <h2 class="course-title">Italian Cooking</h2>
+
+            <div class="accordion custom-accordion" id="courseAccordion">
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#one">
+                        Course Duration
+                    </button>
+                    <div id="one" class="accordion-collapse collapse"></div>
+                </div>
+          
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#two">
+                    Course Format
+                    </button>
+                    <div id="two" class="accordion-collapse collapse" ></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#three">
+                    Teaching Level
+                    </button>
+                    <div id="three" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#four">
+                    Alternatives
+                    </button>
+                    <div id="four" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#five">
+                    Including Dishes
+                    </button>
+                    <div id="five" class="accordion-collapse collapse"></div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-lg-6">
+            <img src="images/Fotografia gastronómica - ALEJANDRO POSADA.png" class="chef-img1" alt="Chef Cooking">
+        </div>
+
+    </div>
+
+    <div class="row g-5" style="margin-top: 100px;">
+        <div class="col-lg-6">
+            <img src="images/_Symphony of Sashimi_ Culinary Maestro at Work 🍣🔪_.png" class="chef-img1" alt="Chef Cooking">
+        </div>
+
+        <div class="col-lg-6 mb-4">
+            <h2 class="course-title">Chinese & Asian Cooking</h2>
+
+            <div class="accordion custom-accordion" id="courseAccordion">
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#one">
+                        Course Duration
+                    </button>
+                    <div id="one" class="accordion-collapse collapse"></div>
+                </div>
+          
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#two">
+                    Course Format
+                    </button>
+                    <div id="two" class="accordion-collapse collapse" ></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#three">
+                    Teaching Level
+                    </button>
+                    <div id="three" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#four">
+                    Alternatives
+                    </button>
+                    <div id="four" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#five">
+                    Including Dishes
+                    </button>
+                    <div id="five" class="accordion-collapse collapse"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-5" style="margin-top: 100px;">
+        <div class="col-lg-6 mb-4">
+            <h2 class="course-title">Continental Cooking</h2>
+
+            <div class="accordion custom-accordion" id="courseAccordion">
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#one">
+                        Course Duration
+                    </button>
+                    <div id="one" class="accordion-collapse collapse"></div>
+                </div>
+          
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#two">
+                    Course Format
+                    </button>
+                    <div id="two" class="accordion-collapse collapse" ></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#three">
+                    Teaching Level
+                    </button>
+                    <div id="three" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#four">
+                    Alternatives
+                    </button>
+                    <div id="four" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#five">
+                    Including Dishes
+                    </button>
+                    <div id="five" class="accordion-collapse collapse"></div>
+                </div>
+
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <img src="images/chef image.png" class="chef-img1" alt="Chef Cooking">
+        </div>
+    </div>
+
+    <div class="row g-5" style="margin-top: 100px;">
+        <div class="col-lg-6">
+            <img src="images/African Female Chef Cooking in Modern Kitchen with Steaming Pot (HD Culinary Image).png" class="chef-img1" alt="Chef Cooking">
+        </div>
+
+        <div class="col-lg-6 mb-4">
+            <h2 class="course-title">Mexican Cooking</h2>
+
+            <div class="accordion custom-accordion" id="courseAccordion">
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#one">
+                        Course Duration
+                    </button>
+                    <div id="one" class="accordion-collapse collapse"></div>
+                </div>
+          
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#two">
+                    Course Format
+                    </button>
+                    <div id="two" class="accordion-collapse collapse" ></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#three">
+                    Teaching Level
+                    </button>
+                    <div id="three" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#four">
+                    Alternatives
+                    </button>
+                    <div id="four" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#five">
+                    Including Dishes
+                    </button>
+                    <div id="five" class="accordion-collapse collapse"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-5" style="margin-top: 100px;margin-bottom: 100px;">
+        <div class="col-lg-6 mb-4">
+            <h2 class="course-title">Desserts & Baking</h2>
+
+            <div class="accordion custom-accordion" id="courseAccordion">
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#one">
+                        Course Duration
+                    </button>
+                    <div id="one" class="accordion-collapse collapse"></div>
+                </div>
+          
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#two">
+                    Course Format
+                    </button>
+                    <div id="two" class="accordion-collapse collapse" ></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#three">
+                    Teaching Level
+                    </button>
+                    <div id="three" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#four">
+                    Alternatives
+                    </button>
+                    <div id="four" class="accordion-collapse collapse"></div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#five">
+                    Including Dishes
+                    </button>
+                    <div id="five" class="accordion-collapse collapse"></div>
+                </div>
+
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <img src="images/chef!.png" class="chef-img1" alt="Chef Cooking">
+        </div>
+    </div>
+  
+</div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+
+      <div class="col-lg-3 col-md-6 text-center text-lg-start">
+        <div class="logo-wrapper">
+            <img src="images/download - 2025-09-20T133804.354.png" class="logo-img">
+            <div class="logo-overlay">
+            My Cooking<br>My Style
+            </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Explore Classes</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Get in Touch</h5>
+        <p class="mb-1 fs-4">Chennai, Guindy</p>
+        <p class="mb-1 fs-4">91+3894827403</p>
+        <p class="mb-0 fs-4">Nazer003@gmail.com</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>Terms & Service</span> &nbsp; | &nbsp;
+      <span>Privacy & Policy</span>
+    </div>
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

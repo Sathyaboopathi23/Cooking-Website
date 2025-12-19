@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cooking Website</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Italiana&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+<style>
+  .hero-sec{
+    background: url("images/download\ -\ 2025-09-23T122043.102.png") center/cover no-repeat;
+    height: 600px;
+  }
+
+  .premium-section{
+    background:#000;
+    color:#fff;
+    padding:30px 0;
+  }
+
+  .premium-content{
+    margin:20px 100px;
+  }
+
+  .premium-text{
+    font-size:26px;
+    line-height:1.4;
+    font-weight:600;
+    margin-bottom:50px;
+  }
+
+  .premium-btn{
+    display:block;
+    margin: 60px auto;
+    padding:18px 60px;
+    font-size:22px;
+    border-radius:14px;
+    background:linear-gradient(90deg,#f4ef5a,#1aa9f2);
+    color:#000;
+    font-weight:600;
+    text-decoration:none;
+    width:600px;
+    text-align: center;
+  }
+
+  .premium-btn:hover{
+    opacity:0.9;
+  }
+
+  .why-title{
+    font-size:2rem;
+    font-weight:600;
+    margin-bottom:25px;
+  }
+
+  .why-list{
+    list-style:none;
+    padding:0;
+    margin-left: 100px;
+  }
+
+  .why-list li{
+    font-size:1.5rem;
+    margin-bottom:12px;
+  }
+
+  .plan-badge{
+    color:#1da1f2;
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:15px;
+  }
+
+  .plan-title{
+    font-size:30px;
+    font-weight:600;
+    margin-bottom:25px;
+  }
+
+  .plan-list{
+    list-style:none;
+    padding-left:0;
+    margin-left: 100px;
+    margin-bottom:50px;
+  }
+
+  .plan-list li{
+    font-size:1.5rem;
+    margin-bottom:12px;
+    color:#f1f1f1;
+  }
+
+  .gradient-btn{
+    display:block;
+    margin: 10px auto;
+    padding:18px 60px;
+    font-size:22px;
+    font-weight:600;
+    border-radius:14px;
+    background:linear-gradient(90deg,#1da1f2,#b400ff);
+    color:#000;
+    text-decoration:none;
+    width:600px;
+    text-align: center;
+  }
+
+  .gradient-btn1{
+    background: linear-gradient(90deg, #ae00ff,rgb(246, 255, 0));
+  }
+
+  .gradient-btn2{
+    background: linear-gradient(90deg,rgb(246, 255, 0),rgb(255, 98, 0));
+  }
+
+  .gradient-btn:hover{
+    opacity:0.9;
+  }
+
+  .white-btn{
+    display:block;
+    margin: 10px auto;
+    padding:16px 55px;
+    font-size:22px;
+    border-radius:14px;
+    background:#fff;
+    color:#000;
+    font-weight:600;
+    text-decoration:none;
+    width:600px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="logo-wrapper">
+            <img src="images/download - 2025-09-20T133804.354.png" class="logo-img">
+            <div class="logo-overlay">
+            My Cooking<br>My Style
+            </div>
+        </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+      <ul class="navbar-nav gap-4">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="course.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="d-flex align-items-center gap-4">
+      <i class="fa-solid fa-cart-shopping nav-icon"></i>
+      <i class="fa-regular fa-user nav-icon"></i>
+      <button class="btn signin-btn" onclick="window.location.href='signIn.html'">Sign In</button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-sec">
+</section>
+
+<section class="premium-section">
+  <div class="container premium-content">
+
+    <p class="premium-text">
+      The Annual Plan is the most popular choice for passionate learners who want
+      maximum value at the lowest price. For just ₹12,999 / $149 per year,
+      you unlock all the benefits of Premium and save 35% compared to monthly payments.
+    </p>
+
+    <a href="payment.html" class="premium-btn">Try 3 Months for $145</a>
+
+    <h3 class="why-title">Why Join Premium</h3>
+
+    <ul class="why-list">
+      <li><img src="images/craiyon_124530_image.png" alt="" style="width: 30px;margin-right: 10px;">Unlimited Learning</li>
+      <li><img src="images/craiyon_124730_image (1).png" alt="" style="width: 30px;margin-right: 10px;">Learn from Expert Chefs</li>
+      <li><img src="images/craiyon_124851_image.png" alt="" style="width: 30px;margin-right: 10px;"> Interactive Experience</li>
+      <li><img src="images/craiyon_125012_image.png" alt="" style="width: 30px;margin-right: 10px;"> Exclusive Recipe Library</li>
+      <li><img src="images//craiyon_125134_image.png" alt="" style="width: 30px;margin-right: 10px;"> Certification</li>
+      <li><img src="images/craiyon_125429_image.png" alt="" style="width: 30px;margin-right: 10px;"> Private Community Access</li>
+      <li><img src="images/craiyon_131827_image.png" alt="" style="width: 30px;margin-right: 10px;"> Continuous Updates</li>
+      <li><img src="images/craiyon_125819_image.png" alt="" style="width: 30px;margin-right: 10px;">Best Value for Serious Learners</li>
+    </ul>
+
+  </div>
+</section>
+
+<section class="premium-section">
+    <div class="container premium-content">
+        <h3 class="why-title">Available Plans</h3>
+        <p class="plan-badge" style="margin-left: 50px;"><img src="images/craiyon_131827_image.png" alt="" style="width: 30px;margin-right: 10px;">Premium</p>
+        <div class="plan-title" style="margin-left: 50px;">
+        1. Monthly Plan - ₹1,499 / $19
+        </div>
+
+        <p class="premium-text">
+        The Monthly Plan is perfect if you want to try out our cooking classes
+        with no long-term commitment. For just ₹1,499 / $19 per month,
+        you get full access to all premium features and courses.
+        </p>
+
+        <ul class="plan-list">
+            <li>Unlimited Access to all courses (beginner to advanced)</li>
+            <li>Live Cooking Sessions with expert chefs</li>
+            <li>Exclusive Masterclasses updated every month</li>
+            <li>Downloadable Recipes & E-Books</li>
+            <li>Interactive Q&A – get feedback on your cooking</li>
+            <li>Premium Community Access to share and learn with others</li>
+            <li>Verified Certificate upon completing courses</li>
+        </ul>
+
+        <a href="#" class="gradient-btn ">
+        Try 3 Months For ₹1,499 / $19
+        </a>
+        <br>
+        <a href="#" class="white-btn">
+        One-Time Payment
+        </a>
+
+        <p class="plan-badge" style="margin-left: 50px;margin-top: 75px;"><img src="images/craiyon_131827_image.png" alt="" style="width: 30px;margin-right: 10px;">Premium</p>
+        <div class="plan-title" style="margin-left: 50px;">
+        2. Quaterly Plan - ₹3,999 / $49
+        </div>
+
+        <p class="premium-text">
+        The Quater Plan is ideal for learners who want to commit their cooking journey with more savings than the monthly option. For just ₹3,999 / $49 every 3 months, you'll enjoy full premium benefits at a discounted rate.
+        </p>
+
+        <ul class="plan-list">
+            <li>Unlimited Access to all courses (Beginner -> Advanced -> Masterclasses)</li>
+            <li>Exclusive Chef-Led Sessions updated every month</li>
+            <li>Downloadable Recipe Books, Meal Plans & kitchen Guides</li>
+            <li>Interactive Live Q&A with chefs for personal feedback</li>
+            <li>Private Cooking Community Access - share dishes & tips with members</li>
+            <li>Verified Certificate upon completing courses</li>
+            <li>New Recipes & Lessions Every Month - always stay updated</li>
+        </ul>
+
+        <a href="#" class="gradient-btn gradient-btn1">
+        Try 6 Months For ₹3,999 / $49
+        </a>
+        <br>
+        <a href="#" class="white-btn">
+        One-Time Payment
+        </a>
+
+        <p class="plan-badge" style="margin-left: 50px;margin-top: 75px;"><img src="images/craiyon_131827_image.png" alt="" style="width: 30px;margin-right: 10px;">Premium</p>
+        <div class="plan-title" style="margin-left: 50px;">
+        3. Annual Plan (Best Value) - ₹12,999 / $149 (Save 35%)
+        </div>
+
+        <p class="premium-text">
+        The Annual Plan is our most popular choice, designed for passionate learners who want to unlocked their full cooking potential while saving the most. For just ₹12,999 / $149 per year, you enjoy all premium benefits and save 35% compared to the monthly plan.
+        </p>
+
+        <ul class="plan-list">
+            <li>Unlimited Access to all courses for 12 months</li>
+            <li>-> From beginner basics to advanced chef-level lessons</li>
+            <li>Exclusive Masterclasses with expert chefs</li>
+            <li>Live Interactive Sessions & Q&A - ask questions in real-time</li>
+            <li>Downloadable Recipe E-Book, Kitchen Guides & Meal Plans</li>
+            <li>Verified Certificate upon completing courses</li>
+            <li>Private Premium Community Access- connect with chefs & leraners worldwide</li>
+            <li>Continuous Updates - fresh recipes and lessons added every month</li>
+            <li>1-on-1 Mentorship (priority access for annual members)</li>
+            <li>Special Discounts & Bonuses on kitchen tools and partner events</li>
+        </ul>
+
+        <a href="#" class="gradient-btn gradient-btn2">
+        Try 12 Months For ₹12,999 / $149
+        </a>
+        <br>
+        <a href="#" class="white-btn">
+        One-Time Payment
+        </a>
+    </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+
+      <div class="col-lg-3 col-md-6 text-center text-lg-start">
+        <div class="logo-wrapper">
+            <img src="images/download - 2025-09-20T133804.354.png" class="logo-img">
+            <div class="logo-overlay">
+            My Cooking<br>My Style
+            </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Explore Classes</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Get in Touch</h5>
+        <p class="mb-1 fs-4">Chennai, Guindy</p>
+        <p class="mb-1 fs-4">91+3894827403</p>
+        <p class="mb-0 fs-4">Nazer003@gmail.com</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>Terms & Service</span> &nbsp; | &nbsp;
+      <span>Privacy & Policy</span>
+    </div>
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

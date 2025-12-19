@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cooking Website</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Italiana&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+<style>
+  .success-title {
+    color: white;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin:25px auto;
+  }
+
+  .success-text {
+    font-size: 1.2rem;
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .plan-badge{
+  color:#1da1f2;
+  font-size:22px;
+  font-weight:600;
+  margin-bottom:15px;
+}
+
+  .plan-text {
+    font-size: 1.2rem;
+    color: white;
+    margin-left: 100px;
+  }
+
+  .plan-card {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 28px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #00aaff, #b100ff);
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 25px;
+    margin-left: 100px;
+  }
+
+  .plan-card span {
+    font-size: 1.5rem;
+    font-weight: 400;
+  }
+
+  .premium-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .check-icon {
+    width: 18px;
+    height: 18px;
+    background: #00c2ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+  }
+
+  .email-text {
+    font-size: 1.2rem;
+    color:white;
+    margin-left: 100px;
+  }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="logo-wrapper">
+            <img src="images/download - 2025-09-20T133804.354.png" class="logo-img">
+            <div class="logo-overlay">
+            My Cooking<br>My Style
+            </div>
+        </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+      <ul class="navbar-nav gap-4">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="course.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="d-flex align-items-center gap-4">
+      <i class="fa-solid fa-cart-shopping nav-icon"></i>
+      <i class="fa-regular fa-user nav-icon"></i>
+      <button class="btn signin-btn" onclick="window.location.href='signIn.html'">Sign In</button>
+    </div>
+  </div>
+</nav>
+
+<h2 class="success-title">Payment Successful</h2>
+<p class="success-text">
+  We've received your payment. A confirmation receipt has been sent to your registered email.
+</p>
+
+<p class="plan-text">Your Plan Is On:</p>
+
+<div class="plan-card">
+  <span>Monthly Plan</span>
+  <strong style="font-size: 1.5rem;">₹1,499 / $19</strong>
+  
+  <p class="plan-badge">
+    <img src="images/craiyon_131827_image.png" alt=""  style="width: 30px;margin-right: 10px;">
+    Premium
+  </p>
+</div>
+
+<p class="email-text">
+  Your Payment Confirmation was send to Your Email
+</p>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

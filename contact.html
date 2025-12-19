@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cooking Website</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Italiana&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+<style>
+    .contact-section {
+        min-height: 100vh;
+        background: url("images/5540f8223a77b5b622a81de553151d63026be41d.jpg") center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        padding: 60px 0;
+    }
+
+    .contact-box {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(6px);
+        border-radius: 20px;
+        padding: 50px;
+    }
+
+    .contact-title {
+        font-size: 36px;
+        font-weight: 700;
+        margin-bottom: 30px;
+        color: #000;
+    }
+
+    .form-control {
+        border-radius: 12px;
+        padding: 18px 20px;
+        font-size: 18px;
+        border: none;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        margin-bottom: 25px;
+    }
+
+    textarea.form-control {
+        height: 160px;
+        resize: none;
+    }
+
+    .submit-btn {
+        background-color: #14a6f4;
+        color: #fff;
+        font-size: 22px;
+        padding: 14px 40px;
+        border-radius: 14px;
+        border: none;
+        float: right;
+    }
+
+    .submit-btn:hover {
+        background-color: #0d8fd4;
+    }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="logo-wrapper">
+            <img src="images/download - 2025-09-20T133804.354.png" class="logo-img">
+            <div class="logo-overlay">
+            My Cooking<br>My Style
+            </div>
+        </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+      <ul class="navbar-nav gap-4">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link " href="course.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link " href="blog.html">Blogs</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="d-flex align-items-center gap-4">
+      <i class="fa-solid fa-cart-shopping nav-icon"></i>
+      <i class="fa-regular fa-user nav-icon"></i>
+      <button class="btn signin-btn" onclick="window.location.href='signIn.html'">Sign In</button>
+    </div>
+  </div>
+</nav>
+
+<section class="contact-section">
+  <div class="container">
+    <div class="contact-box">
+
+      <div class="row">
+        <div class="col-lg-6" style="margin-top: 75px;">
+          <input type="text" class="form-control" placeholder="Location">
+          <input type="text" class="form-control" placeholder="+91 3873902383">
+          <input type="email" class="form-control" placeholder="example@gmail.com">
+          <input type="text" class="form-control" placeholder="Landmark">
+        </div>
+
+        <div class="col-lg-6">
+          <h2 class="contact-title">Get Your Message</h2>
+          <input type="text" class="form-control" placeholder="Name">
+          <input type="text" class="form-control" placeholder="Phone No">
+          <input type="email" class="form-control" placeholder="E-mail">
+          <textarea class="form-control" placeholder="Message..."></textarea>
+
+          <button class="submit-btn mt-3">Submit</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+
+      <div class="col-lg-3 col-md-6 text-center text-lg-start">
+        <div class="logo-wrapper">
+            <img src="images/download - 2025-09-20T133804.354.png" class="logo-img">
+            <div class="logo-overlay">
+            My Cooking<br>My Style
+            </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Explore Classes</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Get in Touch</h5>
+        <p class="mb-1 fs-4">Chennai, Guindy</p>
+        <p class="mb-1 fs-4">91+3894827403</p>
+        <p class="mb-0 fs-4">Nazer003@gmail.com</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>Terms & Service</span> &nbsp; | &nbsp;
+      <span>Privacy & Policy</span>
+    </div>
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

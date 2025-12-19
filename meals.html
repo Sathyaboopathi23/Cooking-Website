@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cooking Website</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Italiana&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+<style>
+    .meal-section{
+      min-height: 600px;
+    }
+
+    .meal-text {
+      background-color: #000;
+      color: #fff;
+      padding: 80px 60px;
+      
+    }
+
+    .meal-text h1 {
+      font-size: 3rem;
+      font-weight: 400;
+      margin-left: 50px;
+      margin-bottom: 50px;
+    }
+
+    .meal-text h2 {
+      font-size: 2.8rem;
+      font-family:serif;
+      font-weight: 600;
+      margin-bottom: 50px;
+    }
+
+    .meal-text p {
+      font-size: 2rem;
+      font-family: "Itim",serif;
+      line-height: 1.4;
+      color: #ddd;
+    }
+
+    .meal-image img {
+      width: 100%;
+      height: 60%;
+      object-fit: cover;
+    }
+
+    .ingredients-section {
+      padding: 80px 70px;
+    }
+
+    .ingredients-section h1 {
+      font-size: 3rem;
+      font-weight: 600;
+      margin-bottom: 50px;
+      color: white;
+    }
+
+    .ingredients-section h3 {
+      font-size: 2.5rem;
+      font-weight: 500;
+      margin-left: 50px;
+      margin-bottom: 30px;
+      color: white;
+    }
+
+    .ingredients-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .ingredients-list li {
+      display: flex;
+      align-items: flex-start;
+      margin-left: 100px;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      line-height: 1.6;
+      color: white;
+    }
+
+    .bullet {
+      width: 18px;
+      height: 18px;
+      background-color: #ff8c1a;
+      margin-right: 20px;
+      margin-top: 8px;
+      flex-shrink: 0;
+    }
+
+    .instruction-section {
+      padding: 30px 60px;
+      background-color: #fff;
+      margin-bottom: 25px;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: #ff8c1a;
+      margin-bottom: 30px;
+    }
+
+    .step {
+      font-size: 2rem;
+      line-height: 1.4;
+      margin-bottom: 40px;
+      margin-left: 50px;
+    }
+
+    .step strong {
+      font-weight: 800;
+    }
+
+    .search-box {
+      max-width: 900px;
+      margin: 60px auto;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 18px 60px 18px 30px;
+      border-radius: 18px;
+      border: none;
+      font-size: 22px;
+    }
+
+    .search-box i {
+      position: absolute;
+      right: 25px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 22px;
+      color: #000;
+    }
+
+    .recipe-card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 25px;
+      height: 100%;
+    }
+
+    .recipe-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+    .recipe-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 15px;
+    }
+
+    .recipe-title {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .likes {
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .likes i {
+      color: #000;
+      margin-right: 5px;
+      cursor: pointer;
+    }
+
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="logo-wrapper">
+            <img src="images/download - 2025-09-20T133804.354.png" class="logo-img">
+            <div class="logo-overlay">
+            My Cooking<br>My Style
+            </div>
+        </div>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+      <ul class="navbar-nav gap-4">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="course.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="d-flex align-items-center gap-4">
+      <i class="fa-solid fa-cart-shopping nav-icon"></i>
+      <i class="fa-regular fa-user nav-icon"></i>
+      <button class="btn signin-btn" onclick="window.location.href='signIn.html'">Sign In</button>
+    </div>
+  </div>
+</nav>
+
+<section class="container-fluid meal-section" >
+  <div class="row g-0">
+    <div class="col-lg-6 meal-text">
+      <h1>Everyday Meals</h1>
+      <h2>Bibimbap (Korean Rice Bowl)</h2>
+      <p>
+        Juicy, tender beef bulgogi mixed with a medley of vegetables,
+        a fried egg, steamed rice, and the most delicious spicy,
+        savory gochujang sauce. Each bite of this bibimbap yields
+        a delightful mixture of flavors and textures.
+      </p>
+    </div>
+
+    <div class="col-lg-6 meal-image">
+      <img src="images/Bibimbap (Korean Rice Bowl).png"
+           alt="Bibimbap Dish">
+    </div>
+  </div>
+</section>
+
+<section class="ingredients-section container-fluid mt-5">
+  <div class="row">
+    <div class="col-lg-8">
+      <h1>Ingredients</h1>
+      <h3>Beef and Marinade</h3>
+
+      <ul class="ingredients-list">
+        <li>
+          <span class="bullet"></span>
+          8 oz thinly sliced beef ribeye, sirloin, or tenderloin
+        </li>
+        <li>
+          <span class="bullet"></span>
+          3 garlic cloves minced
+        </li>
+        <li>
+          <span class="bullet"></span>
+          1 tablespoon soy sauce
+        </li>
+        <li>
+          <span class="bullet"></span>
+          1 tablespoon honey
+        </li>
+        <li>
+          <span class="bullet"></span>
+          2 teaspoon sesame oil
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-lg-8">
+
+      <h3>Vegetables</h3>
+
+      <ul class="ingredients-list">
+        <li>
+          <span class="bullet"></span>
+          1 cup bean sprouts
+        </li>
+        <li>
+          <span class="bullet"></span>
+          1 bunch (8 oz) spinach ends trimmed and washed
+        </li>
+        <li>
+          <span class="bullet"></span>
+          1 carrot julienned
+        </li>
+        <li>
+          <span class="bullet"></span>
+          8 shiitake mushrooms stems removed and thinly sliced
+        </li>
+        <li>
+          <span class="bullet"></span>
+          1 zucchini chopped into half moons
+        </li>
+        <li>
+          <span class="bullet"></span>
+          2 cloves garlic finely minced divided
+        </li>
+        <li>
+          <span class="bullet"></span>
+          1 1/4 teaspoon salt divided
+        </li>
+        <li>
+          <span class="bullet"></span>
+          1 1/4 teaspoon sesame oil divided
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-lg-8">
+
+      <h3>Bibimbap Sauce</h3>
+
+      <ul class="ingredients-list">
+        <li>
+          <span class="bullet"></span>
+          1/4 cup Changchun
+        </li>
+        <li>
+          <span class="bullet"></span>
+          2 garlic cloves finely minced
+        </li>
+        <li>
+          <span class="bullet"></span>
+          2 tablespoon rice vinegar
+        </li>
+        <li>
+          <span class="bullet"></span>
+          1 tablespoon soy sauce
+        </li>
+        <li>
+          <span class="bullet"></span>
+          2 tablespoon sugar
+        </li>
+        <li>
+          <span class="bullet"></span>
+          2 teaspoon sesame oil
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-lg-8">
+
+      <h3>Bowl</h3>
+
+      <ul class="ingredients-list">
+        <li>
+          <span class="bullet"></span>
+          3 cups cooked short-grain rice
+        </li>
+        <li>
+          <span class="bullet"></span>
+          3 fried eggs
+        </li>
+        <li>
+          <span class="bullet"></span>
+          Sesame seedds
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-lg-8">
+      <h3>Instructions</h3>
+    </div>
+  </div>  
+</section>
+
+<section class="instruction-section container-fluid">
+  <div class="row">
+    <div class="col-lg-12">
+      <h2 class="section-title">Beef</h2>
+      <p class="step">
+        <strong>1. Marinate the beef.</strong>
+        In a large mixing bowl, add the beef, garlic, soy sauce, honey, and
+        sesame oil. Mix until combined. Cover and marinate for at least
+        30 minutes or overnight.
+      </p>
+      <p class="step">
+        <strong>2. Cook the beef.</strong>
+        In a large skillet, heat 1 tablespoon of cooking oil over medium-high
+        heat until hot. Add the beef in batches to prevent overcrowding the
+        pan and cook for 3-4 minutes, or until the beef is cooked on both
+        sides. Set aside.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="instruction-section container-fluid border-top">
+  <div class="row">
+    <div class="col-lg-12">
+      <h2 class="section-title">Vegetables</h2>
+      <p class="step">
+        <strong>1. Blanch the bean sprouts.</strong>
+        In a large pot, bring water and salt to a boil. Add the bean sprouts and boil for 5 minutes or until softened. Remove and cool with cold water, and squeeze out all the excess water. Then season with one clove minced garlic, 1/4 teaspoon salt, and 1/4 teaspoon sesame oil.
+      </p>
+      <p class="step">
+        <strong>2. Blanch the spinach.</strong>
+        Blanch the spinach in boiling salted water in the same pot for 30 seconds. Then cool with cold water and squeeze out all the excess water. Then, mix one clove minced garlic, 1/4 teaspoon salt, and 1/4 teaspoon sesame oil until combined.
+      </p>
+      <p class="step">
+        <strong>3. Saute the zucchini.</strong>
+        Heat one tablespoon of cooking oil in a medium skillet over medium heat. Add the zucchini, 1/4 teaspoon salt, and 1/4 teaspoon and cook for 2-3 minutes, or until wilted.Remove and set aside.
+      </p>
+      <p class="step">
+        <strong>4. Saute the carrots.</strong>
+        In the same pan, heat one tablespoon of cooking oil in a medium skillet over medium heat. And the carrots, 1/4 teaspoon salt, and 1/4 teaspoon and cook for 2-3 minutes, or until wilted.Remove and set aside.
+      </p>
+      <p class="step">
+        <strong>4. Saute the shiitake mushrooms.</strong>
+        In the same pan, heat one tablespoon of cooking oil in a medium skillet over medium heat. And the carrots, 1/4 teaspoon salt, and 1/4 teaspoon and cook for 2-3 minutes, or until wilted.Remove and set aside.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="instruction-section container-fluid">
+  <div class="row">
+    <div class="col-lg-12">
+      <h2 class="section-title">Bibimbap Sauce</h2>
+      <p class="step">
+        <strong>1. Mix the sauce.</strong>
+        In a small mixing bowl, add the gochujang, garlic, rice vinegar, soy sauce, sugar, and sesame oil. Mix until combined and set aside.
+      </p>
+      <p class="step">
+        <strong>2. Assemble.</strong>
+        In a medium bowl, add rice, arrange the beef, mushrooms, carrots, spinach, zucchini, and bean sprouts on top. Drizzle the bibimbap bowl with Changchun sauce and garnish with fried eggs and sesame seeds. Enjoy!
+      </p>
+    </div>
+  </div>
+</section>
+
+<h1 style="color: white;margin: 50px;font-size: 3rem;">More Ideas</h1>
+<div class="search-box">
+  <input type="text" placeholder="Search More">
+  <i class="fa-solid fa-magnifying-glass"></i>
+</div>
+
+<div class="container pb-5">
+  <div class="row g-4">
+    
+    <div class="col-lg-4 col-md-6">
+      <div class="recipe-card">
+        <img src="images/Quick and Easy Cashew Chicken Sheet Pan Meals.png" alt="Chicken Meals">
+        <div class="recipe-info">
+          <div class="recipe-title">Cashew Chicken Meals</div>
+          <div class="likes"><i class="fa-solid fa-heart"></i>120</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="recipe-card">
+        <img src="images/Potato Curry with Peas.png" alt="Potato Curry">
+        <div class="recipe-info">
+          <div class="recipe-title">Potato Curry With Peas</div>
+          <div class="likes"><i class="fa-solid fa-heart"></i>190</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="recipe-card">
+        <img src="images/10 Easy Dinner Recipes – Quick Meals Anyone Can Cook!.png" alt="Chicken Stir Fry">
+        <div class="recipe-info">
+          <div class="recipe-title">Chicken Stir Fry</div>
+          <div class="likes"><i class="fa-solid fa-heart"></i>210</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="row g-4 mt-5 mb-5">
+    
+    <div class="col-lg-4 col-md-6">
+      <div class="recipe-card">
+        <img src="images/Tofu and Broccoli Stir Fry.png" alt="Broccoli Stir Fry">
+        <div class="recipe-info">
+          <div class="recipe-title">Broccoli Stir Fry</div>
+          <div class="likes"><i class="fa-solid fa-heart"></i>150</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="recipe-card">
+        <img src="images/Veg Hakka Noodles.png" alt="Veg Hakka Noodles">
+        <div class="recipe-info">
+          <div class="recipe-title">Veg Hakka Noodles</div>
+          <div class="likes"><i class="fa-solid fa-heart"></i>1,220</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="recipe-card">
+        <img src="images/24 Sizzling Beef Stir Fry Recipes to Spice Up Your Weeknights -.png" alt="Beef Stir Fry">
+        <div class="recipe-info">
+          <div class="recipe-title">Beef Stir Fry</div>
+          <div class="likes"><i class="fa-solid fa-heart"></i>50</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+
+      <div class="col-lg-3 col-md-6 text-center text-lg-start">
+        <div class="logo-wrapper">
+            <img src="images/download - 2025-09-20T133804.354.png" class="logo-img">
+            <div class="logo-overlay">
+            My Cooking<br>My Style
+            </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Explore Classes</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <h5>Get in Touch</h5>
+        <p class="mb-1 fs-4">Chennai, Guindy</p>
+        <p class="mb-1 fs-4">91+3894827403</p>
+        <p class="mb-0 fs-4">Nazer003@gmail.com</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>Terms & Service</span> &nbsp; | &nbsp;
+      <span>Privacy & Policy</span>
+    </div>
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
